@@ -2,14 +2,14 @@ import './App.css'
 import React from 'react';
 
 function App() {
-  // Collage de 6 fotos locales
+  // Collage de 6 fotos locales para Netlify
   const imagenes = [
-    '/src/fotos/20250627_132928.jpg',
-    '/src/fotos/20250627_132810.jpg',
-    '/src/fotos/20250614_163707.jpg',
-    '/src/fotos/20250524_163311.jpg',
-    '/src/fotos/20250214_173201.jpg',
-    '/src/fotos/1df7f6af383147ecbdada098e5bf3c7e.jpg',
+    '/fotos/20250627_132928.jpg',
+    '/fotos/20250627_132810.jpg',
+    '/fotos/20250614_163707.jpg',
+    '/fotos/20250524_163311.jpg',
+    '/fotos/20250214_173201.jpg',
+    '/fotos/1df7f6af383147ecbdada098e5bf3c7e.jpg',
   ];
   const mensajes = [
     'Mi princesa',
